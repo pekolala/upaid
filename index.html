@@ -105,6 +105,20 @@
             font-family: 'Shippori Mincho', serif;
             letter-spacing: 0.02em;
         }
+        /* スマホでの不自然な和文改行を防ぐ */
+        h1, h2, h3, h4, summary, dt {
+            word-break: auto-phrase;
+            line-break: strict;
+            overflow-wrap: break-word;
+            text-wrap: balance;
+        }
+        p, li, dd, td {
+            line-break: strict;
+            overflow-wrap: break-word;
+        }
+        .ib {
+            display: inline-block;
+        }
         /* スクロールバーの非表示化 */
         #nav-scroll-container::-webkit-scrollbar {
             display: none;
@@ -373,10 +387,10 @@
 
                 <!-- Main Copy -->
                 <p class="text-amber-700 text-xs sm:text-sm md:text-base font-semibold tracking-wide mb-3">
-                    「検索しても出てこない」「問い合わせにつながらない」とお悩みの方へ
+                    <span class="ib">「検索しても出てこない」</span><span class="ib">「問い合わせにつながらない」</span><span class="ib">とお悩みの方へ</span>
                 </p>
-                <h1 class="font-editorial text-[1.65rem] sm:text-4xl lg:text-[2.65rem] font-bold text-stone-900 leading-[1.35] mb-6">
-                    信頼が伝わり、<br class="hidden sm:inline">しっかり選ばれるホームページを。
+                <h1 class="font-editorial text-[1.6rem] sm:text-4xl lg:text-[2.65rem] font-bold text-stone-900 leading-[1.35] mb-6">
+                    <span class="ib">信頼が伝わり、</span><br class="hidden sm:inline"><span class="ib">しっかり選ばれる</span><span class="ib">ホームページを。</span>
                 </h1>
 
                 <!-- Subcopy -->
@@ -468,7 +482,7 @@
                     <img src="worry.webp" alt="ホームページ制作でお悩みの方のイメージ" class="w-18 h-18 sm:w-20 sm:h-20 rounded-full object-cover border-2 border-stone-100 shadow-sm">
                 </div>
                 <p class="text-xs font-semibold text-brand-700 tracking-[0.18em] uppercase mb-2.5">Problems</p>
-                <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900">こんなお悩み、ありませんか？</h2>
+                <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900"><span class="ib">こんなお悩み、</span><span class="ib">ありませんか？</span></h2>
                 <div class="w-10 h-0.5 bg-brand-600 mx-auto mt-5"></div>
             </div>
 
@@ -496,8 +510,8 @@
             </div>
 
             <div class="mt-12 text-center reveal">
-                <p class="inline-block text-brand-900 font-semibold text-base sm:text-lg bg-brand-50 px-7 py-4 rounded-xl border border-brand-200/70">
-                    そんなお悩み、<ruby>up aid<rt>アップエイド</rt></ruby> にまとめてお任せください。
+                <p class="inline-block text-brand-900 font-semibold text-base sm:text-lg bg-brand-50 px-6 sm:px-7 py-4 rounded-xl border border-brand-200/70">
+                    <span class="ib">そんなお悩み、</span><span class="ib"><ruby>up aid<rt>アップエイド</rt></ruby> に</span><span class="ib">まとめてお任せください。</span>
                 </p>
             </div>
         </div>
@@ -508,7 +522,7 @@
         <div class="max-w-5xl mx-auto">
             <div class="text-center mb-14 reveal">
                 <p class="text-xs font-semibold text-brand-700 tracking-[0.18em] uppercase mb-2.5">Why up aid</p>
-                <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900">up aid が選ばれる5つの理由</h2>
+                <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900"><span class="ib">up aid が選ばれる</span><span class="ib">5つの理由</span></h2>
                 <div class="w-10 h-0.5 bg-brand-600 mx-auto mt-5"></div>
             </div>
 
@@ -567,7 +581,7 @@
             <div class="text-center max-w-3xl mx-auto mb-14 reveal">
                 <p class="text-xs font-semibold text-amber-700 tracking-[0.18em] uppercase mb-2.5">Avoid Pitfalls</p>
                 <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900">
-                    格安ホームページ制作でよくある「3つの後悔」
+                    <span class="ib">格安ホームページ制作でよくある</span><span class="ib">「3つの後悔」</span>
                 </h2>
                 <div class="w-10 h-0.5 bg-brand-600 mx-auto mt-5"></div>
                 <p class="text-stone-600 text-sm sm:text-base mt-5 leading-relaxed">
@@ -768,7 +782,7 @@
                 <div class="text-center max-w-3xl mx-auto mb-10 reveal">
                     <p class="text-xs font-semibold text-brand-700 tracking-[0.18em] uppercase mb-2.5">Demo Showcase</p>
                     <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900">
-                        サンプルサイト一覧（デモ9選）
+                        <span class="ib">サンプルサイト一覧</span><span class="ib">（デモ9選）</span>
                     </h3>
                     <div class="w-10 h-0.5 bg-brand-600 mx-auto mt-5"></div>
                     <p class="text-stone-600 text-sm sm:text-base mt-5 leading-relaxed">
@@ -878,7 +892,7 @@
         <div class="max-w-5xl mx-auto">
             <div class="text-center mb-14 reveal">
                 <p class="text-xs font-semibold text-brand-700 tracking-[0.18em] uppercase mb-2.5">Why Affordable</p>
-                <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900">なぜ、この価格で制作できるのか？</h2>
+                <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900"><span class="ib">なぜ、この価格で</span><span class="ib">制作できるのか？</span></h2>
                 <div class="w-10 h-0.5 bg-brand-600 mx-auto mt-5"></div>
                 <p class="mt-5 text-stone-600 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
                     「安いけれど大丈夫かな？」と感じられるのは自然なことです。品質を削るのではなく、制作以外の余計な経費をかけないことで、手が届きやすい価格を実現しています。
@@ -1302,7 +1316,7 @@
             <div class="text-center max-w-3xl mx-auto mb-14 reveal">
                 <p class="text-xs font-semibold text-brand-700 tracking-[0.18em] uppercase mb-2.5">Column</p>
                 <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900">
-                    小規模事業者のためのWeb運用のヒント
+                    <span class="ib">小規模事業者のための</span><span class="ib">Web運用のヒント</span>
                 </h2>
                 <div class="w-10 h-0.5 bg-brand-600 mx-auto mt-5"></div>
                 <p class="text-stone-600 text-sm sm:text-base mt-5 leading-relaxed">
@@ -1661,7 +1675,7 @@
         <div class="max-w-3xl mx-auto text-center">
             <div class="reveal">
                 <p class="text-xs font-semibold text-brand-700 tracking-[0.18em] uppercase mb-2.5">Contact</p>
-                <h2 class="font-editorial text-2xl sm:text-3xl font-bold mb-4 text-stone-900">ホームページのこと、まずは気軽に相談してみませんか。</h2>
+                <h2 class="font-editorial text-2xl sm:text-3xl font-bold mb-4 text-stone-900"><span class="ib">ホームページのこと、</span><span class="ib">まずは気軽に</span><span class="ib">相談してみませんか。</span></h2>
                 <p class="text-sm sm:text-base text-stone-600 mb-10 max-w-2xl mx-auto leading-[1.85]">
                     お見積もりや制作についてのご相談は無料です。LINEから友だち追加してメッセージをお送りいただくか、お問い合わせフォームよりご連絡ください。
                 </p>
